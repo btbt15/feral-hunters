@@ -4,3 +4,4 @@
 - 2026-07-27: add .env.example
 - 2026-07-28: add batch mint support
 - 2026-07-29: add frontend skeleton
+- 2026-07-30: add whitelist merkle verification

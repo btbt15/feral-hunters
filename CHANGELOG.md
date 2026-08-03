@@ -7,3 +7,4 @@
 - 2026-07-30: add whitelist merkle verification
 - 2026-08-01: style landing page
 - 2026-08-01: add events for tracking
+- 2026-08-03: add events for tracking

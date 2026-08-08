@@ -10,3 +10,4 @@
 - 2026-08-03: add events for tracking
 - 2026-08-03: add frontend skeleton
 - 2026-08-08: document deployment steps
+- 2026-08-08: add initial project scaffold
